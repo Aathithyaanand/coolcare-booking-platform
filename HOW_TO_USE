@@ -1,0 +1,35 @@
+COOL CARE BOOKING PLATFORM — OVERVIEW & USER GUIDE
+Live Website: https://coolcare2026-one.vercel.app
+
+============================================================
+1. WHAT IS THE COOL CARE BOOKING PLATFORM?
+============================================================
+Cool Care Booking Platform is a web-based appointment 
+scheduling system built for an air conditioning service 
+center in Kumbakonam. It replaces manual phone scheduling 
+with a fast, structured online booking workflow.
+
+============================================================
+2. HOW TO USE THE PLATFORM (FOR CUSTOMERS)
+============================================================
+
+A. Home Page
+   - Visit https://coolcare2026-one.vercel.app to view 
+     available AC services (installation, maintenance, 
+     repair, and general servicing).
+
+B. Book a Service Appointment
+   - Select the required service type.
+   - Enter your contact details, address, and preferred 
+     appointment date/time.
+   - Submit the booking request to receive confirmation 
+     and status updates.
+
+============================================================
+3. FOR SERVICE ADMINISTRATORS
+============================================================
+- Authorized staff can log into the Admin Dashboard to 
+  view incoming service requests, manage appointment 
+  schedules, and update job statuses.
+- Note: Production credentials and backend configurations 
+  are kept private for live business security.
